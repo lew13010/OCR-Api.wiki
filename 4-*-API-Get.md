@@ -35,6 +35,15 @@ yourdomain.com/api/get/adverts/category/category-1
 }
 ```
 
+#### Return Failure :
+
+```
+{
+ 'success'   =>  false,
+ 'code'      =>  412,
+ 'message'   => 'La categorie demandé est vide ou n'existe pas dans la BDD'
+}
+
 
 ## Get adverts by city
 
@@ -71,6 +80,16 @@ yourdomain.com/api/get/adverts/city/Paris
 }
 ```
 
+#### Return Failure :
+
+```
+{
+ 'success'   =>  false,
+ 'code'      =>  412,
+ 'message'   => 'La ville demandé est vide ou n'existe pas dans la BDD'
+}
+```
+
 ## Get adverts by category and by city
 
 yourdomain.com/api/get/adverts/category/{category}city/{city}
@@ -104,5 +123,15 @@ yourdomain.com/api/get/adverts/category/Categorie-1/city/Paris
       "images": [
         null
       ]
+}
+```
+
+#### Return Failure :
+
+```
+{
+ 'success'   =>  false,
+ 'code'      =>  412,
+ 'message'   => 'La ville/categorie demandé est vide ou n'existe pas dans la BDD'
 }
 ```
