@@ -35,7 +35,8 @@ yourdomain.com/api/get/adverts/category/category-1
       "description": "image",
       "images": [
         null
-      ]
+      ],
+  "page": "1/1"
 }
 ```
 
@@ -84,7 +85,8 @@ yourdomain.com/api/get/adverts/city/Paris
       "description": "image",
       "images": [
         null
-      ]
+      ],
+  "page": "1/1"
 }
 ```
 
@@ -134,7 +136,8 @@ yourdomain.com/api/get/adverts/category/Categorie-1/city/Paris
       "description": "image",
       "images": [
         null
-      ]
+      ],
+  "page": "1/1"
 }
 ```
 
