@@ -43,7 +43,7 @@ yourdomain.com/api/get/adverts/category/category-1
  'code'      =>  412,
  'message'   => 'La categorie demandé est vide ou n'existe pas dans la BDD'
 }
-
+```
 
 ## Get adverts by city
 
