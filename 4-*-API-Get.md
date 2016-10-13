@@ -2,13 +2,17 @@
 
 ## Get adverts by category
 
-yourdomain.com/api/get/adverts/category/{category}
+yourdomain.com/api/get/adverts/category/{category}/{pagination}
 
 ### Parameters
 
 #### Mandatory :
 
  - category (slugCat)
+
+#### Optional :
+
+ - pagination default : '1'
 
 #### Exemple
 
@@ -20,7 +24,7 @@ yourdomain.com/api/get/adverts/category/category-1
 {
  'success'   =>  true,
  'code'      =>  200,
-  "message": "Les annonces de la categorie : categorie-1",
+  "message": "1 annonces trouvé dans la categorie : categorie-1",
   "annonces": [
     {
       "id": 1,
@@ -47,13 +51,17 @@ yourdomain.com/api/get/adverts/category/category-1
 
 ## Get adverts by city
 
-yourdomain.com/api/get/adverts/city/{city}
+yourdomain.com/api/get/adverts/city/{city}/{pagination}
 
 ### Parameters
 
 #### Mandatory :
 
  - city (name)
+
+#### Optional :
+
+ - pagination default : '1'
 
 #### Exemple
 
@@ -65,7 +73,7 @@ yourdomain.com/api/get/adverts/city/Paris
 {
  'success'   =>  true,
  'code'      =>  200,
-  "message": "Les annonces de la ville: Paris",
+  "message": "1 annonces trouvé dans la ville: Paris",
   "annonces": [
     {
       "id": 1,
@@ -92,7 +100,7 @@ yourdomain.com/api/get/adverts/city/Paris
 
 ## Get adverts by category and by city
 
-yourdomain.com/api/get/adverts/category/{category}city/{city}
+yourdomain.com/api/get/adverts/category/{category}city/{city}/{pagination}
 
 ### Parameters
 
@@ -100,6 +108,10 @@ yourdomain.com/api/get/adverts/category/{category}city/{city}
 
  - category (slugCat)
  - city (name)
+
+#### Optional :
+
+ - pagination default : '1'
 
 #### Exemple
 
@@ -111,7 +123,7 @@ yourdomain.com/api/get/adverts/category/Categorie-1/city/Paris
 {
  'success'   =>  true,
  'code'      =>  200,
-  "message": "Les annonces de la ville: Paris",
+  "message": "1 annonces trouvé dans la ville : Paris et dans la categorie: Categorie 1",
   "annonces": [
     {
       "id": 1,
