@@ -25,3 +25,13 @@ yourdomain.com/api/delete/advert/1
  'message'   => 'Annonce supprimé avec succès',
 }
 ```
+
+#### Return Failure:
+
+```
+{
+ 'success'   =>  false,
+ 'code'      =>  412,
+ 'message'   => 'Aucun article n'a été trouvé avec cet id'
+}
+```
