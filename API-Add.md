@@ -37,3 +37,34 @@ yourdomain.com/api/add/city?name=yourFrenchCity
 ```
 
 ## Add advert
+
+yourdomain.com/api/add/advert?{parameters}
+
+#### Parameters
+
+* Mandatory :
+
+ - title
+ - category (slugCat)
+ - city (name)
+
+* API verifies if the city exist in Database.
+* API verifies if the category exist in Database.
+
+* Optional :
+
+ - price
+ - images
+
+
+
+#### Return Success :
+
+```
+{
+ 'success'   =>  true,
+ 'code'      =>  200,
+ 'message'   => 'Annonce ajoutée avec succès',
+ 'id'        =>  1
+}
+```
