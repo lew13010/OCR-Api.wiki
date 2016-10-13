@@ -12,7 +12,7 @@ yourdomain.com/api/get/adverts/category/{category}/{pagination}
 
 #### Optional :
 
- - pagination default : '1'
+ - pagination (default : '1')
 
 #### Exemple
 
@@ -61,7 +61,7 @@ yourdomain.com/api/get/adverts/city/{city}/{pagination}
 
 #### Optional :
 
- - pagination default : '1'
+ - pagination (default : '1')
 
 #### Exemple
 
@@ -111,7 +111,7 @@ yourdomain.com/api/get/adverts/category/{category}city/{city}/{pagination}
 
 #### Optional :
 
- - pagination default : '1'
+ - pagination (default : '1')
 
 #### Exemple
 
