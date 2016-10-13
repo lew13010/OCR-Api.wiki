@@ -4,7 +4,7 @@
 
 yourdomain.com/api/add/category?name=yourCategory
 
-* API verifies the duplicate, no duplicate possible
+* API verifies the duplicate. (No duplicate possible)
 
 ## Add city*
 
