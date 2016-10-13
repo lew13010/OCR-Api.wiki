@@ -2,7 +2,7 @@
 
 ## Add category
 
-yourdomain.com/api/add/category?name=yourCategory
+yourdomain.com/api/add/category?name=Categorie 1
 
 * API verifies the duplicate. (No duplicate possible)
 
@@ -20,7 +20,7 @@ yourdomain.com/api/add/category?name=yourCategory
 
 ## Add city
 
-yourdomain.com/api/add/city?name=yourFrenchCity
+yourdomain.com/api/add/city?name=Paris
 
 * API verifies if the city exist in France. (Only French cities are accepted)
 * API verifies the duplicate. (No duplicate possible)
@@ -56,7 +56,7 @@ yourdomain.com/api/add/advert?{parameters}
 
 #### Exemple
 
-yourdomain.com/api/add/advert?title=Title&category=Category&city=Paris&description=My description...&price=10
+yourdomain.com/api/add/advert?title=Title&category=Categorie-1&city=Paris&description=My description...&price=10
 
 #### Return Success :
 
