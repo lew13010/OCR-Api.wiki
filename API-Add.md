@@ -1,12 +1,12 @@
 # Query list "POST" to add
 
-## Add category*
+## Add category
 
 yourdomain.com/api/add/category?name=yourCategory
 
 * API verifies the duplicate. (No duplicate possible)
 
-#### Return Success
+#### Return Success :
 
 ```
 {
@@ -18,14 +18,14 @@ yourdomain.com/api/add/category?name=yourCategory
 ```
 
 
-## Add city*
+## Add city
 
 yourdomain.com/api/add/city?name=yourFrenchCity
 
 * API verifies if the city exist in France. (Only French cities are accepted)
 * API verifies the duplicate. (No duplicate possible)
 
-#### Return Success
+#### Return Success :
 
 ```
 {
