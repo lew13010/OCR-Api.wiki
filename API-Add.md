@@ -40,9 +40,9 @@ yourdomain.com/api/add/city?name=yourFrenchCity
 
 yourdomain.com/api/add/advert?{parameters}
 
-#### Parameters
+### Parameters
 
-* Mandatory :
+#### Mandatory :
 
  - title
  - category (slugCat)
@@ -52,7 +52,7 @@ yourdomain.com/api/add/advert?{parameters}
 * API verifies if the city exist in Database.
 * API verifies if the category exist in Database.
 
-* Optional :
+#### Optional :
 
  - price (integer)
  - images
