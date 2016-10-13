@@ -17,6 +17,16 @@ yourdomain.com/api/add/category?name=Categorie 1
 }
 ```
 
+#### Return Failure:
+
+```
+{
+ 'success'   =>  false,
+ 'code'      =>  412,
+ 'message'   =>  "La categorie 'Categorie 1' existe déjà dans la BDD avec l'id : 1"
+}
+```
+
 
 ## Add city
 
@@ -33,6 +43,16 @@ yourdomain.com/api/add/city?name=Paris
  'code'      =>  200,
  'message'   => 'Ville ajoutée avec succès',
  'id'        =>  1
+}
+```
+
+#### Return Failure:
+
+```
+{
+ 'success'   =>  false,
+ 'code'      =>  412,
+ 'message'   =>  "La ville 'Rio de janeiro' n'existe pas en France"
 }
 ```
 
@@ -66,5 +86,15 @@ yourdomain.com/api/add/advert?title=Title&category=Categorie-1&city=Paris&descri
  'code'      =>  200,
  'message'   => 'Annonce ajoutée avec succès',
  'id'        =>  1
+}
+```
+
+#### Return Failure:
+
+```
+{
+ 'success'   =>  false,
+ 'code'      =>  412,
+ 'message'   =>  'Veuillez saisir le parametre "title"'
 }
 ```
