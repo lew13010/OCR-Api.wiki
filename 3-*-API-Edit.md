@@ -33,3 +33,13 @@ yourdomain.com/api/edit/advert/1?title=Title&category=Category&city=Paris&descri
  'id'        =>  1
 }
 ```
+
+#### Return Failure :
+
+```
+{
+ 'success'   =>  false,
+ 'code'      =>  412,
+ 'message'   => "Veuillez saisir l'id de l'article"
+}
+```
