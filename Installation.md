@@ -46,3 +46,9 @@
  ```
  $ php bin/console doctrine:schema:update --force
  ```
+
+## USE
+
+* IMPORTANT
+ 
+ Create in first one category and one city before create your first advert. 
