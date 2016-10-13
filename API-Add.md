@@ -45,12 +45,9 @@ yourdomain.com/api/add/advert?{parameters}
 #### Mandatory :
 
  - title
- - category (slugCat)
- - city (name)
+ - category (slugCat) *API verifies if the category exist in Database.*
+ - city (name) *API verifies if the city exist in Database.*
  - description
-
-* API verifies if the city exist in Database.
-* API verifies if the category exist in Database.
 
 #### Optional :
 
