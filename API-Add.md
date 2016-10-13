@@ -47,16 +47,19 @@ yourdomain.com/api/add/advert?{parameters}
  - title
  - category (slugCat)
  - city (name)
+ - description
 
 * API verifies if the city exist in Database.
 * API verifies if the category exist in Database.
 
 * Optional :
 
- - price
+ - price (integer)
  - images
 
+#### Exemple
 
+yourdomain.com/api/add/advert?title=Title&category=Category&city=Paris&description=My description...&price=10
 
 #### Return Success :
 
