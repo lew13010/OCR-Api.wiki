@@ -72,7 +72,7 @@ yourdomain.com/api/add/advert?{parameters}
 #### Optional :
 
  - price (integer)
- - images
+ - images (only format : png/jpg/jpeg)
 
 #### Exemple
 
