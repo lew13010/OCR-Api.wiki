@@ -48,7 +48,7 @@ stof_doctrine_extensions:
  $ php bin/console doctrine:schema:update --force
  ```
 
-#### Assets
+### Assets
 
  ```
 assets:install --symlink 
