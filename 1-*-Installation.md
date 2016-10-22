@@ -1,24 +1,6 @@
 # INSTALLATION
 
-#### Routes
- * Routes *(app/config/routing.yml)*:
- 
-  ```
-  api_advert:
-      resource: "@ApiAdvertBundle/Resources/config/routing.yml"
-      prefix:   /
-  ```
-
-### Configuration and Parameters
-
- * Activate Sluggable *(app/config/config.yml)*:
-```
-stof_doctrine_extensions:
-    default_locale: "%locale%"
-    orm:
-        default:
-             slugabble: true
-```
+### Parameters
  
  * Key ApiGoogleMap :
  ```
