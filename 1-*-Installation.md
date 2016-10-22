@@ -8,6 +8,7 @@
       resource: "@ApiAdvertBundle/Resources/config/routing.yml"
       prefix:   /
   ```
+
 ### Configuration and Parameters
 
  * Activate Sluggable *(app/config/config.yml)*:
