@@ -1,9 +1,7 @@
 # INSTALLATION
 
-### Parameters
+### Key ApiGoogleMap
  
- * Key ApiGoogleMap :
-
  ```
  parameters:
     key_google_api: xxx
