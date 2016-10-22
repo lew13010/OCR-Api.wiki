@@ -102,7 +102,7 @@ yourdomain.com/api/get/adverts/city/Paris
 
 ## Get adverts by category and by city
 
-yourdomain.com/api/get/adverts/category/{category}city/{city}/{pagination}
+yourdomain.com/api/get/adverts/category/{category}/city/{city}/{pagination}
 
 ### Parameters
 
