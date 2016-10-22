@@ -13,7 +13,7 @@
  * Activate Sluggable *(app/config/config.yml)*:
  ```
 stof_doctrine_extensions:
-    default_locale: "%locale%"
+    * default_locale: "%locale%"
     orm:
         default:
             sluggable: true
