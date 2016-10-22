@@ -1,20 +1,5 @@
 # INSTALLATION
 
-### Enable the bundle
-
- * Enable the bundle in your *app/AppKernel.php*
- 
- ```
- class AppKernel extends Kernel
- {
-     public function registerBundles()
-     {
-         $bundles = [
-         ...
-             new Api\AdvertBundle\ApiAdvertBundle()
-         ]
- ```
- 
 #### Routes
  * Routes *(app/config/routing.yml)*:
  
@@ -28,6 +13,7 @@
  * Activate Sluggable *(app/config/config.yml)*:
  ```
 stof_doctrine_extensions:
+
     default_locale: "%locale%"
     orm:
         default:
